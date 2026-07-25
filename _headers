@@ -1,0 +1,57 @@
+# HTTPS and Security Headers
+/*
+  # Force HTTPS
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  
+  # Security Headers
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  X-XSS-Protection: 1; mode=block
+  Referrer-Policy: strict-origin-when-cross-origin
+  
+  # Content Security Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https: blob:; font-src 'self' data:; connect-src 'self';
+  
+  # Permissions Policy
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  
+  # Cache Control for HTML
+  Cache-Control: no-cache, no-store, must-revalidate
+  Pragma: no-cache
+  Expires: 0
+
+# CSS Files
+/css/*
+  Cache-Control: public, max-age=31536000
+  Content-Type: text/css; charset=utf-8
+
+# JavaScript Files
+/js/*
+  Cache-Control: public, max-age=31536000
+  Content-Type: application/javascript; charset=utf-8
+
+# Image Files
+/assets/*.jpeg
+  Cache-Control: no-cache, no-store, must-revalidate
+  Content-Type: image/jpeg
+  Access-Control-Allow-Origin: *
+  
+/assets/*.jpg
+  Cache-Control: no-cache, no-store, must-revalidate
+  Content-Type: image/jpeg
+  Access-Control-Allow-Origin: *
+  
+/assets/*.png
+  Cache-Control: no-cache, no-store, must-revalidate
+  Content-Type: image/png
+  Access-Control-Allow-Origin: *
+  
+/assets/*.svg
+  Cache-Control: no-cache, no-store, must-revalidate
+  Content-Type: image/svg+xml
+  Access-Control-Allow-Origin: *
+
+# SVG Files
+*.svg
+  Cache-Control: public, max-age=31536000
+  Content-Type: image/svg+xml

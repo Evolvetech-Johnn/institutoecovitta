@@ -1,0 +1,184 @@
+# ===== INSTITUTO ECOVITTA - GITIGNORE =====
+
+# ===== SISTEMA OPERACIONAL =====
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===== EDITORES E IDEs =====
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Atom
+.atom/
+
+# JetBrains IDEs
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ===== NODE.JS (para futuro uso) =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+.npm
+.eslintcache
+.stylelintcache
+.node_repl_history
+*.tgz
+*.tar.gz
+.yarn-integrity
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ===== LOGS =====
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ===== CACHE =====
+.cache/
+.parcel-cache/
+.next/
+out/
+build/
+dist/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+
+# ===== TEMPORÁRIOS =====
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ===== BACKUP =====
+*.bak
+*.backup
+*.old
+*.orig
+
+# ===== NETLIFY =====
+.netlify/
+
+# ===== ARQUIVOS DE CONFIGURAÇÃO SENSÍVEIS =====
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+config.json
+secrets.json
+
+# ===== ARQUIVOS DE DEPLOY =====
+# Manter _redirects e netlify.toml
+# !_redirects
+# !netlify.toml
+
+# ===== ARQUIVOS ESPECÍFICOS DO PROJETO =====
+# Arquivos de desenvolvimento local
+local-config.js
+test-data/
+*.test.html
+
+# Arquivos de documentação temporários
+*.draft.md
+notes.txt
+todo.txt
+
+# ===== ARQUIVOS GRANDES =====
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# ===== ARQUIVOS DE MÍDIA GRANDES (manter apenas otimizados) =====
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
+# *.mp4
+# *.mov
+# *.avi
+
+# ===== OUTROS =====
+.sass-cache/
+*.css.map
+*.js.map
+.sourcemaps/

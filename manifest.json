@@ -1,0 +1,40 @@
+{
+  "name": "Instituto EcoVitta - Educação e Conservação Ambiental",
+  "short_name": "EcoVitta",
+  "description": "Instituto dedicado à educação ambiental, conservação da natureza e engajamento comunitário em Londrina-PR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2d5a27",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "assets/logoecovita.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/logoecovita.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "education",
+    "environment",
+    "sustainability"
+  ],
+  "screenshots": [
+    {
+      "src": "assets/logoecovita.jpeg",
+      "sizes": "1280x720",
+      "type": "image/jpeg",
+      "platform": "wide"
+    }
+  ]
+}

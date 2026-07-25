@@ -1,0 +1,60 @@
+{
+  "name": "instituto-ecovitta",
+  "version": "1.0.0",
+  "description": "Website oficial do Instituto EcoVitta - Educação e Conservação Ambiental",
+  "main": "index.html",
+  "scripts": {
+    "predeploy": "node pre-deploy.js",
+    "deploy": "npm run predeploy && echo 'Deploy ready for Netlify'",
+    "validate": "node pre-deploy.js",
+    "clean": "node pre-deploy.js --clean-only",
+    "test": "npm run validate"
+  },
+  "keywords": [
+    "instituto",
+    "ecovitta",
+    "educacao-ambiental",
+    "conservacao",
+    "sustentabilidade",
+    "londrina",
+    "meio-ambiente",
+    "ong",
+    "pevem",
+    "ibedis"
+  ],
+  "author": "Instituto EcoVitta",
+  "license": "MIT",
+  "homepage": "https://institutoecovitta.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Johnnvgp/institutoecovita.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Johnnvgp/institutoecovita/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "devDependencies": {},
+  "dependencies": {},
+  "files": [
+    "index.html",
+    "assets/",
+    "css/",
+    "js/",
+    "manifest.json",
+    "robots.txt",
+    "sitemap.xml",
+    "_redirects",
+    "netlify.toml",
+    "politica-privacidade.html",
+    "termos-uso.html"
+  ]
+}
