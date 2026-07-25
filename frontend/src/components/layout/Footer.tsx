@@ -20,6 +20,8 @@ export function Footer() {
             </div>
             <p className="text-green-100 mb-6 max-w-sm leading-relaxed">
               Dedicados à educação ambiental, conservação da natureza e engajamento comunitário para um futuro sustentável.
+              <br /><br />
+              <span className="font-semibold text-white">CNPJ:</span> [Inserir CNPJ]
             </p>
             <div className="flex items-center gap-4">
               <a href="https://facebook.com/institutoecovitta" target="_blank" rel="noopener noreferrer" className="p-2 bg-green-800 rounded-full hover:bg-green-700 transition-colors" aria-label="Facebook">
@@ -57,6 +59,7 @@ export function Footer() {
           <div>
             <h4 className="text-lg font-semibold mb-6 text-white border-b border-green-800 pb-2 inline-block">Links Úteis</h4>
             <ul className="space-y-3">
+              <li><Link to="/transparencia" className="text-green-100 font-semibold hover:text-white transition-colors">Portal de Transparência</Link></li>
               <li><Link to="/#about" className="text-green-100 hover:text-white transition-colors">Sobre Nós</Link></li>
               <li><Link to="/#projects" className="text-green-100 hover:text-white transition-colors">Projetos</Link></li>
               <li><Link to="/#registration" className="text-green-100 hover:text-white transition-colors">Cadastro</Link></li>

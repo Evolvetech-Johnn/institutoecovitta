@@ -4,8 +4,7 @@ import { Layout } from './components/layout/Layout';
 import { Home } from './pages/Home';
 import { Politica } from './pages/Politica';
 import { Termos } from './pages/Termos';
-
-
+import { Transparencia } from './pages/Transparencia';
 function App() {
   return (
     <BrowserRouter>
@@ -14,7 +13,7 @@ function App() {
           <Route index element={<Home />} />
           <Route path="politica-privacidade" element={<Politica />} />
           <Route path="termos-uso" element={<Termos />} />
-
+          <Route path="transparencia" element={<Transparencia />} />
         </Route>
       </Routes>
     </BrowserRouter>

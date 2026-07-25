@@ -14,8 +14,8 @@ export function Registration() {
     const formData = new FormData(e.currentTarget);
     const data = Object.fromEntries(formData.entries());
     
-    // Add type to payload
-    const payload = { ...data, type };
+    // Convert checkbox to boolean and add type to payload
+    const payload = { ...data, type, consent: data.consent === 'on' };
 
     try {
       const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:3001/api';
@@ -111,6 +111,12 @@ export function Registration() {
                       <option value="voluntariado">Voluntariado Geral</option>
                     </select>
                   </div>
+                  <div className="space-y-2 md:col-span-2 flex items-start gap-2 mt-2">
+                    <input type="checkbox" name="consent" id="consent_pf" required className="mt-1 accent-green-600" />
+                    <label htmlFor="consent_pf" className="text-sm text-gray-700">
+                      Li e concordo com a <a href="/politica-privacidade" className="text-green-600 underline hover:text-green-700">Política de Privacidade</a> *
+                    </label>
+                  </div>
                 </div>
                 <button type="submit" disabled={loading} className="w-full py-4 bg-green-700 text-white font-bold rounded-xl hover:bg-green-800 transition-colors shadow-lg mt-8 disabled:opacity-70">
                   {loading ? 'Enviando...' : 'Cadastrar'}
@@ -145,6 +151,12 @@ export function Registration() {
                     <label className="text-sm font-medium text-gray-700">Área de Atuação</label>
                     <input type="text" name="activity_area" className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-green-500 focus:ring-2 focus:ring-green-200 outline-none transition-all" />
                   </div>
+                  <div className="space-y-2 md:col-span-2 flex items-start gap-2 mt-2">
+                    <input type="checkbox" name="consent" id="consent_pj" required className="mt-1 accent-green-600" />
+                    <label htmlFor="consent_pj" className="text-sm text-gray-700">
+                      Li e concordo com a <a href="/politica-privacidade" className="text-green-600 underline hover:text-green-700">Política de Privacidade</a> *
+                    </label>
+                  </div>
                 </div>
                 <button type="submit" disabled={loading} className="w-full py-4 bg-green-700 text-white font-bold rounded-xl hover:bg-green-800 transition-colors shadow-lg mt-8 disabled:opacity-70">
                   {loading ? 'Enviando...' : 'Cadastrar Empresa'}
@@ -178,6 +190,12 @@ export function Registration() {
                   <div className="space-y-2 md:col-span-2">
                     <label className="text-sm font-medium text-gray-700">Missão da Organização</label>
                     <textarea name="activity_area" rows={3} className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-green-500 focus:ring-2 focus:ring-green-200 outline-none transition-all resize-none"></textarea>
+                  </div>
+                  <div className="space-y-2 md:col-span-2 flex items-start gap-2 mt-2">
+                    <input type="checkbox" name="consent" id="consent_ong" required className="mt-1 accent-green-600" />
+                    <label htmlFor="consent_ong" className="text-sm text-gray-700">
+                      Li e concordo com a <a href="/politica-privacidade" className="text-green-600 underline hover:text-green-700">Política de Privacidade</a> *
+                    </label>
                   </div>
                 </div>
                 <button type="submit" disabled={loading} className="w-full py-4 bg-green-700 text-white font-bold rounded-xl hover:bg-green-800 transition-colors shadow-lg mt-8 disabled:opacity-70">

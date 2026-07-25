@@ -11,6 +11,7 @@ CREATE TABLE registrations (
   interest VARCHAR(100),
   contact_person VARCHAR(255),
   activity_area TEXT,
+  consent_accepted_at TIMESTAMP WITH TIME ZONE,
   created_at TIMESTAMP WITH TIME ZONE DEFAULT timezone('utc'::text, now()) NOT NULL
 );
 

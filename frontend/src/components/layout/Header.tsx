@@ -60,6 +60,11 @@ export function Header() {
                 </Link>
               </li>
               <li>
+                <Link to="/transparencia" onClick={() => setIsMenuOpen(false)} className="text-green-700 font-bold hover:text-green-800 transition-colors">
+                  Transparência
+                </Link>
+              </li>
+              <li>
                 <Link to={isHome ? "#about" : "/#about"} onClick={(e) => handleNavClick(e, 'about')} className="hover:text-green-700 transition-colors">
                   Sobre
                 </Link>
@@ -85,7 +90,7 @@ export function Header() {
               href="#registration"
               className="px-6 py-2.5 bg-green-700 text-white text-sm font-medium rounded-full hover:bg-green-800 transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
             >
-              Doe Agora
+              Quero Contribuir
             </a>
           </nav>
 
@@ -104,12 +109,13 @@ export function Header() {
       {isMenuOpen && (
         <div className="md:hidden absolute top-20 left-0 w-full bg-white border-b border-gray-100 shadow-lg py-4 px-4 flex flex-col gap-4">
           <Link to={isHome ? "#home" : "/"} onClick={(e: React.MouseEvent<HTMLAnchorElement>) => handleNavClick(e, 'home')} className="text-gray-700 font-medium py-2 border-b border-gray-50">Início</Link>
+          <Link to="/transparencia" onClick={() => setIsMenuOpen(false)} className="text-green-700 font-bold py-2 border-b border-green-50">Transparência</Link>
           <Link to={isHome ? "#about" : "/#about"} onClick={(e: React.MouseEvent<HTMLAnchorElement>) => handleNavClick(e, 'about')} className="text-gray-700 font-medium py-2 border-b border-gray-50">Sobre</Link>
           <Link to={isHome ? "#projects" : "/#projects"} onClick={(e: React.MouseEvent<HTMLAnchorElement>) => handleNavClick(e, 'projects')} className="text-gray-700 font-medium py-2 border-b border-gray-50">Projetos</Link>
           <Link to={isHome ? "#registration" : "/#registration"} onClick={(e: React.MouseEvent<HTMLAnchorElement>) => handleNavClick(e, 'registration')} className="text-gray-700 font-medium py-2 border-b border-gray-50">Cadastro</Link>
           <Link to={isHome ? "#contact" : "/#contact"} onClick={(e: React.MouseEvent<HTMLAnchorElement>) => handleNavClick(e, 'contact')} className="text-gray-700 font-medium py-2">Contato</Link>
           <a href="#registration" className="mt-4 px-6 py-3 bg-green-700 text-white text-center font-medium rounded-full w-full">
-            Doe Agora
+            Quero Contribuir
           </a>
         </div>
       )}

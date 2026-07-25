@@ -62,7 +62,7 @@ export function Partnership() {
               
               <div className="bg-white/10 rounded-xl p-4 backdrop-blur-sm">
                 <p className="text-sm">
-                  Os municípios recebem contrapartida de pelo menos <strong className="text-white">10% dos recursos captados</strong> e <strong className="text-white">30% das receitas</strong> são reinvestidas localmente.
+                  Está previsto que os municípios recebam contrapartida de pelo menos <strong className="text-white">10% dos recursos captados</strong> e que <strong className="text-white">30% das receitas</strong> sejam reinvestidas localmente.
                 </p>
               </div>
             </div>
@@ -101,24 +101,6 @@ export function Partnership() {
                 </motion.div>
               ))}
             </div>
-            
-            <motion.div 
-              variants={{
-                hidden: { opacity: 0, scale: 0.95 },
-                visible: { opacity: 1, scale: 1, transition: { delay: 0.3 } }
-              }}
-              className="mt-12 bg-green-50 rounded-2xl p-8 border-l-4 border-green-600"
-            >
-              <blockquote className="text-lg italic text-gray-700 mb-4">
-                "Nasce um ecossistema completo que permite às prefeituras não apenas implementar 
-                projetos de sustentabilidade, mas também gerar receitas através deles. É uma 
-                mudança de paradigma: a sustentabilidade deixa de ser apenas um custo para se 
-                tornar uma fonte de recursos para o município."
-              </blockquote>
-              <cite className="text-sm font-bold text-green-800 block not-italic">
-                — Wemersom Marinho da Gama, Diretor-Presidente do IBEDIS
-              </cite>
-            </motion.div>
           </motion.div>
         </div>
       </div>

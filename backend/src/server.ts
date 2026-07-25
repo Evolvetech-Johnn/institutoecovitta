@@ -1,5 +1,6 @@
 import Fastify from 'fastify'
 import cors from '@fastify/cors'
+import rateLimit from '@fastify/rate-limit'
 import * as dotenv from 'dotenv'
 
 dotenv.config()
@@ -11,7 +12,12 @@ const fastify = Fastify({
 import { registrationRoutes } from './routes'
 
 fastify.register(cors, {
-  origin: '*'
+  origin: ['https://institutoecovitta.vercel.app', 'http://localhost:5174']
+})
+
+fastify.register(rateLimit, {
+  max: 20,
+  timeWindow: '1 minute'
 })
 
 fastify.register(registrationRoutes)

@@ -10,11 +10,7 @@
   "scripts": {
     "dev": "concurrently \"npm run dev -w frontend\" \"npm run dev -w backend\"",
     "build": "npm run build -w frontend && npm run build -w backend",
-    "predeploy": "node pre-deploy.js",
-    "deploy": "npm run predeploy && echo 'Deploy ready'",
-    "validate": "node pre-deploy.js",
-    "clean": "node pre-deploy.js --clean-only",
-    "test": "npm run validate"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
     "instituto",
@@ -30,7 +26,7 @@
   ],
   "author": "Instituto EcoVitta",
   "license": "MIT",
-  "homepage": "https://institutoecovitta.org",
+  "homepage": "https://institutoecovitta.vercel.app",
   "repository": {
     "type": "git",
     "url": "https://github.com/Johnnvgp/institutoecovita.git"
@@ -52,16 +48,7 @@
     "concurrently": "^10.0.4"
   },
   "files": [
-    "index.html",
-    "assets/",
-    "css/",
-    "js/",
-    "manifest.json",
-    "robots.txt",
-    "sitemap.xml",
-    "_redirects",
-    "netlify.toml",
-    "politica-privacidade.html",
-    "termos-uso.html"
+    "frontend/",
+    "backend/"
   ]
 }

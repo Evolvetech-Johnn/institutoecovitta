@@ -2,10 +2,10 @@ import { motion } from 'framer-motion';
 
 export function Stats() {
   const stats = [
-    { number: '50+', label: 'Municípios Parceiros' },
-    { number: '15+', label: 'Projetos Certificados' },
-    { number: '100M+', label: 'Milhões Captados' },
-    { number: '25+', label: 'Organizações Parceiras' },
+    { number: '[Ano]', label: 'Ano de Fundação' },
+    { number: '[X]', label: 'Municípios em Conversa' },
+    { number: '[X]', label: 'Parceiros Institucionais' },
+    { number: '[X]', label: 'Projetos em Estruturação' },
   ];
 
   return (
