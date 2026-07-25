@@ -3,9 +3,15 @@
   "version": "1.0.0",
   "description": "Website oficial do Instituto EcoVitta - Educação e Conservação Ambiental",
   "main": "index.html",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
   "scripts": {
+    "dev": "concurrently \"npm run dev -w frontend\" \"npm run dev -w backend\"",
+    "build": "npm run build -w frontend && npm run build -w backend",
     "predeploy": "node pre-deploy.js",
-    "deploy": "npm run predeploy && echo 'Deploy ready for Netlify'",
+    "deploy": "npm run predeploy && echo 'Deploy ready'",
     "validate": "node pre-deploy.js",
     "clean": "node pre-deploy.js --clean-only",
     "test": "npm run validate"
@@ -42,8 +48,9 @@
     "not dead",
     "not ie 11"
   ],
-  "devDependencies": {},
-  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^10.0.4"
+  },
   "files": [
     "index.html",
     "assets/",
