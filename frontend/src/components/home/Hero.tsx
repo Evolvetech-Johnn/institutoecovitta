@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 
 export function Hero() {
   return (
-    <section id="home" className="relative bg-gradient-to-br from-green-50 to-white overflow-hidden py-16 md:py-24">
+    <section id="home" className="relative bg-background overflow-hidden py-16 md:py-24">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-12">
           
@@ -16,15 +16,15 @@ export function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight mb-6"
+              className="text-4xl md:text-5xl lg:text-6xl font-heading font-extrabold text-foreground leading-tight mb-6"
             >
-              Inovação e <span className="text-green-700">Sustentabilidade</span> para Municípios Verdes
+              Inovação e <span className="text-primary">Sustentabilidade</span> para Municípios Verdes
             </motion.h1>
             <motion.p 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
-              className="text-lg md:text-xl text-gray-600 mb-8 leading-relaxed max-w-xl"
+              className="text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed max-w-xl"
             >
               O Instituto EcoVitta, em parceria com o IBEDIS, desenvolve o Programa de 
               Estruturação Verde Municipal (PEVEM), transformando cidades em polos de 
@@ -36,10 +36,10 @@ export function Hero() {
               transition={{ duration: 0.8, delay: 0.6 }}
               className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto"
             >
-              <a href="#registration" className="px-8 py-3.5 bg-green-700 text-white text-center font-medium rounded-full shadow-lg hover:bg-green-800 hover:shadow-xl transform hover:-translate-y-1 transition-all">
+              <a href="#registration" className="px-8 py-3.5 bg-accent text-white text-center font-medium rounded-full shadow-lg hover:opacity-90 hover:shadow-xl transform hover:-translate-y-1 transition-all">
                 Cadastre-se
               </a>
-              <a href="#about" className="px-8 py-3.5 bg-white text-green-700 text-center font-medium rounded-full shadow border border-green-100 hover:bg-green-50 hover:shadow-md transition-all">
+              <a href="#about" className="px-8 py-3.5 bg-card text-primary text-center font-medium rounded-full shadow border border-border hover:bg-background hover:shadow-md transition-all">
                 Saiba Mais
               </a>
             </motion.div>

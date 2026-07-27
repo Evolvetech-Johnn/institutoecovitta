@@ -24,3 +24,4 @@ CREATE POLICY "Permitir inserções anônimas em registrations"
 ON registrations FOR INSERT 
 TO anon 
 WITH CHECK (true);
+

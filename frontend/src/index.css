@@ -1,9 +1,28 @@
 @import "tailwindcss";
 
+@theme {
+  --color-background: #F8FAFC;
+  --color-card: #FFFFFF;
+  --color-primary: #15803D; /* green-700 */
+  --color-accent: #D97706; /* amber-600 (harmonizes with green) */
+  --color-foreground: #111827; /* gray-900 */
+  --color-muted-foreground: #4B5563; /* gray-600 */
+  --color-border: #E5E7EB; /* gray-200 */
+  --color-destructive: #EF4444; /* red-500 */
+  --font-heading: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+  
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
   }
 }
